@@ -3,6 +3,18 @@
     "description": "Enterprise-grade SEO & GEO engine for Laravel — meta tags, JSON-LD, sitemaps, robots.txt, and llms.txt",
     "keywords": ["laravel", "seo", "meta-tags", "json-ld", "sitemap", "robots-txt", "llms-txt", "open-graph", "structured-data", "geo"],
     "license": "MIT",
+    "homepage": "https://eamirgh.github.io/RankForge",
+    "authors": [
+        {
+            "name": "Amir Ghaffari Heravi",
+            "homepage": "https://www.metanegar.ir",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/eamirgh/RankForge/issues",
+        "source": "https://github.com/eamirgh/RankForge"
+    },
     "type": "library",
     "require": {
         "php": "^8.2",

@@ -519,3 +519,9 @@ Please review [AGENTS.md](AGENTS.md) before contributing. Follow the 3-step deve
 ## License
 
 RankForge is open-sourced software licensed under the [MIT license](LICENSE).
+
+---
+
+## About Metanegar
+
+RankForge is built and maintained by [Metanegar](https://www.metanegar.ir), a digital transformation and software engineering agency in Tabriz, Iran. We design and build custom websites, e-commerce platforms and SEO/GEO systems for businesses that need measurable results, not templates.
